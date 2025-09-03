@@ -43,12 +43,16 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AgainArrayPractice.cs" />
+    <Compile Include="ArrayPractice.cs" />
+    <Compile Include="Arrays.cs" />
     <Compile Include="Basic.cs" />
     <Compile Include="ClassAndObjects.cs" />
     <Compile Include="Patterb.cs" />
     <Compile Include="PatternBasics.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SortingOfArray.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
