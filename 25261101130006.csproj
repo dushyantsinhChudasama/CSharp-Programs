@@ -44,6 +44,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Basic.cs" />
+    <Compile Include="ClassAndObjects.cs" />
     <Compile Include="Patterb.cs" />
     <Compile Include="PatternBasics.cs" />
     <Compile Include="Program.cs" />
